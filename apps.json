@@ -1,54 +1,63 @@
 {
-    "name": "OpenCode iOS 18 (Berry builds)",
-    "identifier": "com.littlestrawberry.opencode-ios18-source",
-    "subtitle": "Unsigned builds of the OpenCode V2 client ported to iOS 17 and 18",
-    "description": "SideStore source for the opencode-ios18 port. New builds land here as they are released.",
-    "iconURL": "https://raw.githubusercontent.com/LittleStrawberry14/opencode-ios18-source/main/icon.png",
-    "website": "https://github.com/LittleStrawberry14/opencode-ios18-source",
-    "tintColor": "#fab283",
-    "featuredApps": [
-        "com.littlestrawberry.opencode-ios18"
-    ],
-    "sourceURL": "https://raw.githubusercontent.com/LittleStrawberry14/opencode-ios18-source/main/apps.json",
-    "apps": [
+  "name": "OpenCode iOS 18 (Berry builds)",
+  "identifier": "com.littlestrawberry.opencode-ios18-source",
+  "subtitle": "Unsigned builds of the OpenCode V2 client ported to iOS 17 and 18",
+  "description": "SideStore source for the opencode-ios18 port. New builds land here as they are released.",
+  "iconURL": "https://raw.githubusercontent.com/LittleStrawberry14/opencode-ios18-source/main/icon.png",
+  "website": "https://github.com/LittleStrawberry14/opencode-ios18-source",
+  "tintColor": "#fab283",
+  "featuredApps": [
+    "com.littlestrawberry.opencode-ios18"
+  ],
+  "sourceURL": "https://raw.githubusercontent.com/LittleStrawberry14/opencode-ios18-source/main/apps.json",
+  "apps": [
+    {
+      "name": "OpenCode",
+      "bundleIdentifier": "com.littlestrawberry.opencode-ios18",
+      "developerName": "LittleStrawberry",
+      "subtitle": "OpenCode V2 client for iOS 17 and 18",
+      "localizedDescription": "A native Swift port of the official OpenCode V2 client for iOS 17 and 18, built from the public Android app as the spec because the official iOS app requires iOS 26. Pairs with your own OpenCode V2 server, streams thinking and replies live over SSE, and supports sessions, model and agent pickers, slash commands, forms, permissions and token usage.",
+      "iconURL": "https://raw.githubusercontent.com/LittleStrawberry14/opencode-ios18-source/main/icon.png",
+      "tintColor": "#fab283",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [],
+        "ipad": []
+      },
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
         {
-            "name": "OpenCode",
-            "bundleIdentifier": "com.littlestrawberry.opencode-ios18",
-            "developerName": "LittleStrawberry",
-            "subtitle": "OpenCode V2 client for iOS 17 and 18",
-            "localizedDescription": "A native Swift port of the official OpenCode V2 client for iOS 17 and 18, built from the public Android app as the spec because the official iOS app requires iOS 26. Pairs with your own OpenCode V2 server, streams thinking and replies live over SSE, and supports sessions, model and agent pickers, slash commands, forms, permissions and token usage.",
-            "iconURL": "https://raw.githubusercontent.com/LittleStrawberry14/opencode-ios18-source/main/icon.png",
-            "tintColor": "#fab283",
-            "category": "utilities",
-            "screenshots": {
-                "iphone": [],
-                "ipad": []
-            },
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {}
-            },
-            "versions": [
-                {
-                    "version": "1.7.0",
-                    "date": "2026-11-30T16:05:56.879095+00:00",
-                    "localizedDescription": "Version 1.7.0 (build 7): multiple servers. Add more OpenCode servers with the manual, pairing link or QR flows, switch between them from the drawer header or Settings, rename or remove each one. Switching fully resets the session view for the new server, each server keeps its own model and agent pick, and a server saved by an earlier version migrates automatically.",
-                    "downloadURL": "https://github.com/LittleStrawberry14/opencode-ios18-source/releases/download/v1.7.0/OpenCode-1.7.0.ipa",
-                    "size": 650195,
-                    "minOSVersion": "17.0",
-                    "beta": false
-                },
-                {
-                    "version": "1.6.0",
-                    "date": "2026-11-29T12:07:41.000000+00:00",
-                    "localizedDescription": "Version 1.6.0 (build 6): fixed Split View navigation at narrow widths, thinking blocks closed by default with markdown inside and close buttons at both ends, and a reworked update path that fixes the send scroll jump, the freeze after answering a form, and keyboard lag.",
-                    "downloadURL": "https://github.com/LittleStrawberry14/opencode-ios18-source/releases/download/v1.6.0/OpenCode-1.6.0.ipa",
-                    "size": 628976,
-                    "minOSVersion": "17.0",
-                    "beta": false
-                }
-            ]
+          "version": "1.8.0",
+          "date": "2026-12-02T20:52:26.642623+00:00",
+          "localizedDescription": "Version 1.8.0 (build 8): reply text streams live again instead of landing whole at the end (the stored message exists from the start of a run, which used to end the live handoff early), markdown tables are sized from their content and scroll horizontally instead of crushing columns and breaking code spans, text is selectable throughout the transcript, expanding a tool or thinking block no longer flashes black or jumps the scroll, and session switching is hardened so refreshes from a closed session cannot outlive it.",
+          "downloadURL": "https://github.com/LittleStrawberry14/opencode-ios18-source/releases/download/v1.8.0/OpenCode-1.8.0.ipa",
+          "size": 670241,
+          "minOSVersion": "17.0",
+          "beta": false
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-30T16:05:56.879095+00:00",
+          "localizedDescription": "Version 1.7.0 (build 7): multiple servers. Add more OpenCode servers with the manual, pairing link or QR flows, switch between them from the drawer header or Settings, rename or remove each one. Switching fully resets the session view for the new server, each server keeps its own model and agent pick, and a server saved by an earlier version migrates automatically.",
+          "downloadURL": "https://github.com/LittleStrawberry14/opencode-ios18-source/releases/download/v1.7.0/OpenCode-1.7.0.ipa",
+          "size": 650195,
+          "minOSVersion": "17.0",
+          "beta": false
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-11-29T12:07:41.000000+00:00",
+          "localizedDescription": "Version 1.6.0 (build 6): fixed Split View navigation at narrow widths, thinking blocks closed by default with markdown inside and close buttons at both ends, and a reworked update path that fixes the send scroll jump, the freeze after answering a form, and keyboard lag.",
+          "downloadURL": "https://github.com/LittleStrawberry14/opencode-ios18-source/releases/download/v1.6.0/OpenCode-1.6.0.ipa",
+          "size": 628976,
+          "minOSVersion": "17.0",
+          "beta": false
         }
-    ],
-    "news": []
+      ]
+    }
+  ],
+  "news": []
 }
