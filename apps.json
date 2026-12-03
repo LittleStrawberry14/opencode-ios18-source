@@ -30,6 +30,15 @@
       },
       "versions": [
         {
+          "version": "1.9.0",
+          "date": "2026-12-03T02:52:16.355504+00:00",
+          "localizedDescription": "Version 1.9.0 (build 9): switching chats no longer leaves a blank page, going full screen on iPad after switching chats no longer crashes, and the chat no longer jumps up when the agent runs a tool.",
+          "downloadURL": "https://github.com/LittleStrawberry14/opencode-ios18-source/releases/download/v1.9.0/OpenCode-1.9.0.ipa",
+          "size": 678571,
+          "minOSVersion": "17.0",
+          "beta": false
+        },
+        {
           "version": "1.8.0",
           "date": "2026-12-02T20:52:26.642623+00:00",
           "localizedDescription": "Version 1.8.0 (build 8): reply text streams live again instead of landing whole at the end (the stored message exists from the start of a run, which used to end the live handoff early), markdown tables are sized from their content and scroll horizontally instead of crushing columns and breaking code spans, text is selectable throughout the transcript, expanding a tool or thinking block no longer flashes black or jumps the scroll, and session switching is hardened so refreshes from a closed session cannot outlive it.",
